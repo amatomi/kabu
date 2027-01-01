@@ -1,5 +1,5 @@
 const STOCK_DATA = {
-    "retrieval_time": "2026/12/31 15:37",
+    "retrieval_time": "2027/01/01 15:58",
     "rankings": {
         "値上がり率": [
             {
